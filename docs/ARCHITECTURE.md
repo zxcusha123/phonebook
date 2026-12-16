@@ -8,8 +8,6 @@
 
 ```
 phonebook/
-├── AGENTS.md                  # правила работы в репозитории
-├── SPEC.md                    # техническое задание
 ├── docs/
 │   └── ARCHITECTURE.md        # этот документ
 ├── include/phonebook/         # публичные заголовки (общие для CLI и Qt)
@@ -134,10 +132,3 @@ virtual bool open() = 0;  virtual void close() = 0;
   `ContactValidator::validateContact`.
 - Выбор бэкенда (`FileStorage` или `PostgresStorage`) выполняется в `main.cpp`
   по `AppConfig` — UI от выбора не зависит.
-
-## 7. Ограничения по задачам (из AGENTS.md)
-
-- Задача 1: ядро и CLI — только C++17, без Qt.
-- Задача 2: Qt 5.14.2 + PostgreSQL; файловое хранилище сохраняется;
-  бэкенд выбирается через `config/app.conf`, аргумент `main` или параметр сборки.
-- Ветки: `task-1-cli-file`, `task-2-qt-postgres` — от актуального `main`.
