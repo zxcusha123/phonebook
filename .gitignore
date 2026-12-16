@@ -31,6 +31,10 @@ test_contacts.db
 *.suo
 *.log
 
+# Локальная конфигурация базы и шаблон пароля
+config/app.conf
+config/app.conf.local
+
 # Системные файлы ОС
 .DS_Store
 Thumbs.db
