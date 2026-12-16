@@ -131,4 +131,3 @@ virtual bool open() = 0;  virtual void close() = 0;
   рождения, список телефонов с выбором типа; перед сохранением вызывает
   `ContactValidator::validateContact`.
 - Выбор бэкенда (`FileStorage` или `PostgresStorage`) выполняется в `main.cpp`
-  по `AppConfig` — UI от выбора не зависит.
