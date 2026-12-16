@@ -1,0 +1,40 @@
+# Папки сборки CMake и артефакты компиляции
+build/
+build-*/
+cmake-build-*/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+
+# Локальные файлы базы контактов (данные пользователей и тестов)
+*.db
+contacts.db
+test_contacts.db
+
+# Кэш IDE и редакторов (оставляем .vscode/launch.json и tasks.json, если нужны)
+.vs/
+.idea/
+.cache/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+*.user
+*.suo
+*.log
+
+# Локальная конфигурация базы и шаблон пароля
+config/app.conf
+config/app.conf.local
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
