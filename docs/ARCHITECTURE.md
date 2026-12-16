@@ -37,7 +37,6 @@ phonebook/
 │       ├── ContactTableModel.h / .cpp   # QAbstractTableModel над IStorage
 │       ├── MainWindow.h / .cpp          # QTableView, панель поиска/сортировки
 │       └── ContactDialog.h / .cpp       # добавление/редактирование контакта
-├── tests/                     # юнит-тесты валидации, поиска, сортировки, хранилищ
 ├── CMakeLists.txt             # общий сборочный скрипт (опции BUILD_CLI / BUILD_QT)
 └── config/
     └── app.conf               # конфигурация: выбор бэкенда (file | postgres), параметры БД
